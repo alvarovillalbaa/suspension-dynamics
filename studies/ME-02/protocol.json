@@ -1,0 +1,11 @@
+{
+  "id": "ME-02",
+  "version": "1.0",
+  "inputs_sha256": {"ME-01.json": "399f577c4bbb4a64a5a90114636c2373a0462d6dc92fc9883e637606ac6c3815"},
+  "evidence": "synthetic computational pilot",
+  "question": "Does minimax tuning preserve grip and ride under tyre uncertainty?",
+  "design": "Compare a fixed passive benchmark, mean nominal optimum and worst-case optimum on a common 4x4 spring/damping grid. ME-01 narrow ensemble, 280/340 kg sprung mass and 180/220 kN/m tyre scenarios. Score ride RMS/2 + dynamic load RMS/static + 6 times mean relative deficit against 0.65 times static load at slip 0.10. Reject contact loss or travel > 60 mm. Hold out 305/375 kg, 165/235 kN/m, new road spectra and arctangent friction. Independently integrate physical equations and export paired loads.",
+  "primary_metric": "Worst held-out dimensionless score, infeasibility counts and time-domain disagreement.",
+  "reference": "https://ctms.engin.umich.edu/CTMS/index.php?example=Suspension&section=SystemModeling",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
