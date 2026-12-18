@@ -1,0 +1,3840 @@
+{
+  "cases": [
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.6326744529192776
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.7897558730471071
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.6478039156790728
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0326755990828358
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.26551288662628
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.1101365182684304
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.976113527182414
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2009107878956087
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.0467608674486597
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6542394347662239
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.805547575795937
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6655606090358029
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.36565317749855
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.6106720675671231
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.46278351670308
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.6113203452077
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.7628502743964103
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.6229812911630475
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0055060625940777
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2359752705723714
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.0809174811792432
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9819685430505011
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.207636716839132
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.0527604853548778
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6606941519245514
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.8134484116425769
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6731199187947893
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.7088110024313723
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.9432022552255597
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.8040034308260644
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7257231361545352
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9385669443079766
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.7759305005247437
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.855558042306822
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.0914537680993368
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.9268326405080258
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7312526910066688
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9359182124497133
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.7741224091401485
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.49832806593424167
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.645327385938149
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.5001528379539678
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.0815918450670545
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.3406620286785227
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.1817747489884907
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.6986925895426054
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9047257640849544
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.7427131791480575
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.8549749452487996
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.0907262595322242
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.9262713615566839
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7422476665988536
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9495127392194309
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.7873093859495638
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.505787223783744
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.6544582509410098
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.5082931847071361
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.3458538225903338
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5994450159521694
+    },
+    {
+      "arm": "benchmark",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.4459386718265592
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.6230452947036786
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.778951167261506
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.6374143263343348
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.9589628500434475
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.205108300546628
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.055680080538582
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.750690001511699
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.9993098657270427
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.846556101325067
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.8439434845585966
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0332768004991528
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8836686030563448
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.5952203065094417
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.8274116716760946
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.6889096964615584
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5996377603821518
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.7494329112758382
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.610077030097243
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.800017177625624
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.047853103995192
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.8969490009634038
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.8384247108762137
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.086174270763327
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.9350447648996925
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.880338543462035
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0781966531847489
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.9272071440542969
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.6449459248186913
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.875084140682719
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.738859942489753
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7923292615378014
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.0227038041371148
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.8584573975971301
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 2.0979437694702536
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.350397838426616
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.1982461642336575
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0954397710540817
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.3468198343951543
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.1817397125719131
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6005616475433249
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.765701325377957
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6124220473509724
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.268114352987523
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5200352480276842
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.3688826327351604
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7483101890859579
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9684173385623737
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.8050360611214631
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 2.066613323474067
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.3197011725825583
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.1672375454859036
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1614464681275636
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.4158219393034936
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2508477365769972
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6258531669841151
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.79688600340686
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6416172640670196
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.2984896546877773
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5492989032607873
+    },
+    {
+      "arm": "sparse_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.39856718426072
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.6230452947036786
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.778951167261506
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.6374143263343348
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.9589628500434475
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.205108300546628
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.055680080538582
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.750690001511699
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.9993098657270427
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.846556101325067
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.8439434845585966
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0332768004991528
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8836686030563448
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.5952203065094417
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.8274116716760946
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.6889096964615584
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5996377603821518
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.7494329112758382
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.610077030097243
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.800017177625624
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.047853103995192
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.8969490009634038
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.8384247108762137
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.086174270763327
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.9350447648996925
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.880338543462035
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0781966531847489
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.9272071440542969
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.6449459248186913
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.875084140682719
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.738859942489753
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7923292615378014
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.0227038041371148
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.8584573975971301
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 2.0979437694702536
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.350397838426616
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.1982461642336575
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0954397710540817
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.3468198343951543
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.1817397125719131
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6005616475433249
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.765701325377957
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6124220473509724
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.268114352987523
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5200352480276842
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.3688826327351604
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.7483101890859579
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.9684173385623737
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.8050360611214631
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 2.066613323474067
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 2.3197011725825583
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 2.1672375454859036
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1614464681275636
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.4158219393034936
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2508477365769972
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.6258531669841151
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 0.79688600340686
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.6416172640670196
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.2984896546877773
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5492989032607873
+    },
+    {
+      "arm": "sparse_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.39856718426072
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5061728878812899
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.6329633230637025
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.506383472823077
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9716014932646895
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2015761489633197
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.046414191958265
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.4504474072769562
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.6986222772848512
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.5438182296074674
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 1.0364560656143351
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.2699681929173658
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 1.1145422853924942
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.1708133431975623
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.4191158535046733
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.2644700990059936
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.4908342741204551
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.613549993712587
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.4908342741204551
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9214802763900511
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.1461459872101736
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.9920150551387997
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.3997816799333895
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.6469867702699625
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.4917884963896793
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 1.024594567230482
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.2570203265386428
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 1.1016734767487173
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.5864318249263438
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.8318862830732718
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.6836464132317428
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5705584523449212
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.747081346172861
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.5902058906506165
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0272128649604575
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2788590628681233
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.1137873032436114
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1838317270993217
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.440691247169851
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2764075754664543
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.7954944340480419
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0219687231828816
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8582120860202811
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 0.9256804112858477
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.182454108460921
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.0181924896694858
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5484397237561144
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.719235297269578
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.5640402460882882
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9775680051739637
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2268063876348234
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.0616591083705715
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1740746958083614
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.4311920539922334
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2663377052732057
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.8019867128106803
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0298095544179258
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8657941242671745
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.2453869579194103
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5052333357818433
+    },
+    {
+      "arm": "dense_nominal",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.3450930474534815
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5061728878812899
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.6329633230637025
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.506383472823077
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9716014932646895
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2015761489633197
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.046414191958265
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.4504474072769562
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.6986222772848512
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.5438182296074674
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 1.0364560656143351
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.2699681929173658
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 1.1145422853924942
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.1708133431975623
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.4191158535046733
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.2644700990059936
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.4908342741204551
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.613549993712587
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.4908342741204551
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9214802763900511
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.1461459872101736
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.9920150551387997
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.3997816799333895
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.6469867702699625
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.4917884963896793
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 1.024594567230482
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.2570203265386428
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 1.1016734767487173
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.5864318249263438
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.8318862830732718
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        295,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.6836464132317428
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5705584523449212
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.747081346172861
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.5902058906506165
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.0272128649604575
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2788590628681233
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.1137873032436114
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1838317270993217
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.440691247169851
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2764075754664543
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.7954944340480419
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0219687231828816
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8582120860202811
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 0.9256804112858477
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.182454108460921
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        170000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.0181924896694858
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.5484397237561144
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "atan",
+      "score": 0.719235297269578
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.05,
+        0.017
+      ],
+      "law": "rational",
+      "score": 0.5640402460882882
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 0.9775680051739637
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.2268063876348234
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.35,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.0616591083705715
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "tanh",
+      "score": 1.1740746958083614
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "atan",
+      "score": 1.4311920539922334
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        1.75,
+        0.017
+      ],
+      "law": "rational",
+      "score": 1.2663377052732057
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "tanh",
+      "score": 0.8019867128106803
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "atan",
+      "score": 1.0298095544179258
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        2.1,
+        0.012
+      ],
+      "law": "rational",
+      "score": 0.8657941242671745
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "tanh",
+      "score": 1.2453869579194103
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "atan",
+      "score": 1.5052333357818433
+    },
+    {
+      "arm": "dense_ensemble",
+      "case": [
+        365,
+        225000,
+        10.6,
+        0.0042
+      ],
+      "law": "rational",
+      "score": 1.3450930474534815
+    }
+  ],
+  "checks": {
+    "scaled_motion_gap": 3.940302752570429e-06,
+    "score_gap": 4.440892098500626e-16,
+    "time_domain_runs": 60,
+    "training": {
+      "dense_ensemble": [
+        [
+          2.4966061045155117,
+          [
+            16000,
+            1100
+          ]
+        ],
+        [
+          2.2514921286457845,
+          [
+            16000,
+            1600
+          ]
+        ],
+        [
+          2.11440602782318,
+          [
+            16000,
+            2100
+          ]
+        ],
+        [
+          2.0337823916078515,
+          [
+            16000,
+            2600
+          ]
+        ],
+        [
+          2.419484937523679,
+          [
+            20000,
+            1100
+          ]
+        ],
+        [
+          2.2082018984349494,
+          [
+            20000,
+            1600
+          ]
+        ],
+        [
+          2.0864660767832985,
+          [
+            20000,
+            2100
+          ]
+        ],
+        [
+          2.0146544164773914,
+          [
+            20000,
+            2600
+          ]
+        ],
+        [
+          2.343811733477004,
+          [
+            24000,
+            1100
+          ]
+        ],
+        [
+          2.165022851674938,
+          [
+            24000,
+            1600
+          ]
+        ],
+        [
+          2.0591089680650585,
+          [
+            24000,
+            2100
+          ]
+        ],
+        [
+          1.9954772485349597,
+          [
+            24000,
+            2600
+          ]
+        ],
+        [
+          2.435331870506556,
+          [
+            28000,
+            1100
+          ]
+        ],
+        [
+          2.1222064383823485,
+          [
+            28000,
+            1600
+          ]
+        ],
+        [
+          2.03192045686787,
+          [
+            28000,
+            2100
+          ]
+        ],
+        [
+          1.9766557643126401,
+          [
+            28000,
+            2600
+          ]
+        ]
+      ],
+      "dense_nominal": [
+        [
+          2.3251869036746915,
+          [
+            16000,
+            1100
+          ]
+        ],
+        [
+          2.061373544016081,
+          [
+            16000,
+            1600
+          ]
+        ],
+        [
+          1.92005464027973,
+          [
+            16000,
+            2100
+          ]
+        ],
+        [
+          1.8379709374889086,
+          [
+            16000,
+            2600
+          ]
+        ],
+        [
+          2.2418436703732874,
+          [
+            20000,
+            1100
+          ]
+        ],
+        [
+          2.017073609232019,
+          [
+            20000,
+            1600
+          ]
+        ],
+        [
+          1.892245390735977,
+          [
+            20000,
+            2100
+          ]
+        ],
+        [
+          1.8192322572533772,
+          [
+            20000,
+            2600
+          ]
+        ],
+        [
+          2.162956457614498,
+          [
+            24000,
+            1100
+          ]
+        ],
+        [
+          1.9729197878726321,
+          [
+            24000,
+            1600
+          ]
+        ],
+        [
+          1.8648013033358244,
+          [
+            24000,
+            2100
+          ]
+        ],
+        [
+          1.800420285016937,
+          [
+            24000,
+            2600
+          ]
+        ],
+        [
+          2.240150845630178,
+          [
+            28000,
+            1100
+          ]
+        ],
+        [
+          1.9291684131070872,
+          [
+            28000,
+            1600
+          ]
+        ],
+        [
+          1.8374075731011472,
+          [
+            28000,
+            2100
+          ]
+        ],
+        [
+          1.7815862209388487,
+          [
+            28000,
+            2600
+          ]
+        ]
+      ],
+      "sparse_ensemble": [
+        [
+          1.707601297965695,
+          [
+            16000,
+            1100
+          ]
+        ],
+        [
+          1.6891929591532484,
+          [
+            16000,
+            1600
+          ]
+        ],
+        [
+          1.774069574301549,
+          [
+            16000,
+            2100
+          ]
+        ],
+        [
+          1.8249605929279031,
+          [
+            16000,
+            2600
+          ]
+        ],
+        [
+          1.6404129649657015,
+          [
+            20000,
+            1100
+          ]
+        ],
+        [
+          1.6398650221570392,
+          [
+            20000,
+            1600
+          ]
+        ],
+        [
+          1.735767870591204,
+          [
+            20000,
+            2100
+          ]
+        ],
+        [
+          1.7952692392680998,
+          [
+            20000,
+            2600
+          ]
+        ],
+        [
+          1.5770763834072672,
+          [
+            24000,
+            1100
+          ]
+        ],
+        [
+          1.5935803566027809,
+          [
+            24000,
+            1600
+          ]
+        ],
+        [
+          1.699153969059668,
+          [
+            24000,
+            2100
+          ]
+        ],
+        [
+          1.7666352116435586,
+          [
+            24000,
+            2600
+          ]
+        ],
+        [
+          1.5184022386436404,
+          [
+            28000,
+            1100
+          ]
+        ],
+        [
+          1.5502378896373799,
+          [
+            28000,
+            1600
+          ]
+        ],
+        [
+          1.6642270638955412,
+          [
+            28000,
+            2100
+          ]
+        ],
+        [
+          1.7390110320790189,
+          [
+            28000,
+            2600
+          ]
+        ]
+      ],
+      "sparse_nominal": [
+        [
+          1.5121356375292028,
+          [
+            16000,
+            1100
+          ]
+        ],
+        [
+          1.4939101043213807,
+          [
+            16000,
+            1600
+          ]
+        ],
+        [
+          1.5788909474725434,
+          [
+            16000,
+            2100
+          ]
+        ],
+        [
+          1.6319138183411903,
+          [
+            16000,
+            2600
+          ]
+        ],
+        [
+          1.444089923450199,
+          [
+            20000,
+            1100
+          ]
+        ],
+        [
+          1.4451512049721411,
+          [
+            20000,
+            1600
+          ]
+        ],
+        [
+          1.5418521362347037,
+          [
+            20000,
+            2100
+          ]
+        ],
+        [
+          1.6027654997387817,
+          [
+            20000,
+            2600
+          ]
+        ],
+        [
+          1.38229667532007,
+          [
+            24000,
+            1100
+          ]
+        ],
+        [
+          1.4006215183340602,
+          [
+            24000,
+            1600
+          ]
+        ],
+        [
+          1.5065418069231737,
+          [
+            24000,
+            2100
+          ]
+        ],
+        [
+          1.5745764207026376,
+          [
+            24000,
+            2600
+          ]
+        ],
+        [
+          1.3245099465852135,
+          [
+            28000,
+            1100
+          ]
+        ],
+        [
+          1.3589913561216997,
+          [
+            28000,
+            1600
+          ]
+        ],
+        [
+          1.4728954471842377,
+          [
+            28000,
+            2100
+          ]
+        ],
+        [
+          1.5476956239519335,
+          [
+            28000,
+            2600
+          ]
+        ]
+      ]
+    }
+  },
+  "code_sha256": "669fd921ef6f77740c0e4a2de0ff256c72b8d79eb4eef58d94a170929878864b",
+  "evidence": "synthetic computational pilot",
+  "id": "ME-02-frequency-ablation",
+  "inputs_sha256": {},
+  "protocol_sha256": "c8527b5df8becc60fd6c720b61c39866f18ad204ad31eed7319cd356b4404a20",
+  "summary": {
+    "benchmark": {
+      "design": [
+        20000,
+        1600
+      ],
+      "failures": 0,
+      "worst_by_law": {
+        "atan": 1.943202,
+        "rational": 1.804003,
+        "tanh": 1.708811
+      },
+      "worst_feasible": 1.943202
+    },
+    "dense_ensemble": {
+      "design": [
+        28000,
+        2600
+      ],
+      "failures": 0,
+      "worst_by_law": {
+        "atan": 1.831886,
+        "rational": 1.683646,
+        "tanh": 1.586432
+      },
+      "worst_feasible": 1.831886
+    },
+    "dense_nominal": {
+      "design": [
+        28000,
+        2600
+      ],
+      "failures": 0,
+      "worst_by_law": {
+        "atan": 1.831886,
+        "rational": 1.683646,
+        "tanh": 1.586432
+      },
+      "worst_feasible": 1.831886
+    },
+    "sparse_ensemble": {
+      "design": [
+        28000,
+        1100
+      ],
+      "failures": 0,
+      "worst_by_law": {
+        "atan": 2.350398,
+        "rational": 2.198246,
+        "tanh": 2.097944
+      },
+      "worst_feasible": 2.350398
+    },
+    "sparse_nominal": {
+      "design": [
+        28000,
+        1100
+      ],
+      "failures": 0,
+      "worst_by_law": {
+        "atan": 2.350398,
+        "rational": 2.198246,
+        "tanh": 2.097944
+      },
+      "worst_feasible": 2.350398
+    }
+  },
+  "version": "2.0"
+}

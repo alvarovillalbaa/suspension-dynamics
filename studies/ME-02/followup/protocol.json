@@ -1,0 +1,78 @@
+{
+  "id": "ME-02-frequency-ablation",
+  "version": "2.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Did denser road excitation or the fitted tyre envelope change the passive design decision?",
+  "deviation": "The first selected setup lost near a body-mode frequency. This exploratory successor changes road coverage, holds the minimax rule fixed across all trained arms, and challenges all selected setups on new inputs. Original designs, outcomes and exchange stay frozen.",
+  "baseline_sha256": {
+    "run.py": "65986ee3252a6143c008a1cc05f960e6263118c7a0d36200adc80f5bd2cc9585",
+    "result.json": "80dafe9de7fb279e23c4eae4ea52ebcf2dc9ce65bc84d336c49089564c25898f",
+    "protocol.json": "b5ad4694b80787161c749591bb462019aaf43980e437e29ef11186bea36bec56",
+    "ME-01.json": "399f577c4bbb4a64a5a90114636c2373a0462d6dc92fc9883e637606ac6c3815"
+  },
+  "training": "Use v1 grid, mass pair, tyre stiffness pair and dimensionless score. Road set is v1 alone or v1 plus the added frequencies. Cross with nominal or narrow tyre ensemble. All arms minimize worst score among contact/travel-feasible designs under tanh. Include fixed benchmark.",
+  "added_road_Hz_m": [
+    [
+      1.3,
+      0.016
+    ],
+    [
+      1.5,
+      0.016
+    ],
+    [
+      1.7,
+      0.016
+    ],
+    [
+      1.9,
+      0.016
+    ],
+    [
+      10.9,
+      0.0045
+    ]
+  ],
+  "holdout_road_Hz_m": [
+    [
+      1.05,
+      0.017
+    ],
+    [
+      1.35,
+      0.017
+    ],
+    [
+      1.75,
+      0.017
+    ],
+    [
+      2.1,
+      0.012
+    ],
+    [
+      10.6,
+      0.0042
+    ]
+  ],
+  "holdout_masses_kg": [
+    295,
+    365
+  ],
+  "holdout_tyre_N_m": [
+    170000,
+    225000
+  ],
+  "holdout_mu_slope_exponent": [
+    0.93,
+    11.5,
+    0.15
+  ],
+  "holdout_laws": [
+    "tanh",
+    "atan",
+    "rational"
+  ],
+  "primary": "Worst feasible score across all 60 unseen case-law pairs, preceded by feasibility count. Report setup changes by factor, comparisons with fixed benchmark and law-stratified worst scores. Neither law nor model is physically validated.",
+  "checks": "Match ME-02 time-domain vs harmonic response with scaled discrepancy under 0.0001, reimplement scoring and compare to original on tanh and arctangent. Ensure v1 sparse ensemble choice recurs."
+}
